@@ -206,7 +206,7 @@
     </td>
     <td style="width:50%; padding:0; background:rgba(255,255,255,.02); border:1px solid rgba(255,255,255,.08); border-radius:8px;">
       <img
-        src="https://streak-stats.demolab.com/?user=Ajaychaki2004&theme=github-dark&hide_border=true"
+        src="https://streak-stats.demolab.com/?user=Ajaychaki2004&theme=github-dark&hide_border=true" 
         alt="GitHub Streak for Ajay chakravarthi" width="100%">
     </td>
   </tr>
