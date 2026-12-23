@@ -1,25 +1,10 @@
-<table width="100%">
-  <tr>
-    <td align="left" valign="middle">
-      <h1>Ajay Chakravarthi</h1>
-      <strong>Full-Stack Developer | AI &amp; GenAI Enthusiast</strong>
-    </td>
-    <td align="right" valign="middle">
-      <a href="https://ajay-chakravarthi.vercel.app/" target="_blank">
-        <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-      </a>
-      <a href="https://www.linkedin.com/in/ajay-chakravarthi/" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-      </a>
-      <a href="https://x.com/ajay_chakii?t=t-F6rZ5yFOZMoqbHvo_JoA&s=09" target="_blank">
-        <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
-      </a>
-      <a href="https://www.instagram.com/ajay_chakii/" target="_blank">
-        <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://www.instagram.com/ajay_chakii/" target="_blank"><img align="right" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://x.com/ajay_chakii?t=t-F6rZ5yFOZMoqbHvo_JoA&s=09" target="_blank"><img align="right" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
+<a href="https://www.linkedin.com/in/ajay-chakravarthi/" target="_blank"><img align="right" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://ajay-chakravarthi.vercel.app/" target="_blank"><img align="right" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+
+<h3>Ajay Chakravarthi</h3>
+<p><strong>Full-Stack Developer | AI &amp; GenAI Enthusiast</strong></p>
 
 ---
 
