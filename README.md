@@ -1,25 +1,25 @@
-<div align="center">
-
-# Ajay Chakravarthi
-
-**Full-Stack Developer | AI & GenAI Enthusiast**
-
-<p>
-  <a href="https://ajay-chakravarthi.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ajay-chakravarthi/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/ajay_chakii?t=t-F6rZ5yFOZMoqbHvo_JoA&s=09" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
-  </a>
-  <a href="https://www.instagram.com/ajay_chakii/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
-
-</div>
+<table width="100%">
+  <tr>
+    <td align="left" valign="middle">
+      <h1>Ajay Chakravarthi</h1>
+      <strong>Full-Stack Developer | AI &amp; GenAI Enthusiast</strong>
+    </td>
+    <td align="right" valign="middle">
+      <a href="https://ajay-chakravarthi.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+      </a>
+      <a href="https://www.linkedin.com/in/ajay-chakravarthi/" target="_blank">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      </a>
+      <a href="https://x.com/ajay_chakii?t=t-F6rZ5yFOZMoqbHvo_JoA&s=09" target="_blank">
+        <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
+      </a>
+      <a href="https://www.instagram.com/ajay_chakii/" target="_blank">
+        <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -75,10 +75,6 @@ Full-stack developer and Python/GenAI enthusiast experienced in building scalabl
 ### RideSafe — Rider Safety & Emergency Response System
 Developed backend services for a rider safety platform using QR-based identification and SOS alerts. Built Supabase-backed APIs to retrieve rider emergency details, notify registered contacts during accidents, and support QR tag e-commerce functionality.
 - **Stack:** Python, TypeScript, React, Supabase, PostgreSQL, REST APIs
-
-### FestiFly — Event Recommendation Platform
-Built a full-stack event discovery and recommendation platform featuring external API integrations and real-time data aggregation. Designed REST APIs and backend services for filtering, caching, and fast data retrieval.
-- **Stack:** Django, React, PostgreSQL
 
 ### Freelance Projects — International Booking & Business Websites
 Contributed to a movie ticket booking platform for clients in Georgia and Russia—implementing seat availability, ticket generation, and interactive frontend seat layouts—and redesigned a naturopathy clinic website with integrated appointment booking.
